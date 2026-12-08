@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:15:33.353853+00:00",
+ "updated": "2026-12-08T12:07:50.574312+00:00",
  "failed": [],
  "orgs": [
   {
@@ -96,7 +96,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 111,
+   "days_open": 112,
    "skills": [],
    "words": 560
   },
@@ -116,7 +116,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Other",
-   "days_open": 122,
+   "days_open": 123,
    "skills": [],
    "words": 760
   },
@@ -136,7 +136,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Sales and partnerships",
-   "days_open": 229,
+   "days_open": 230,
    "skills": [],
    "words": 619
   },
@@ -156,7 +156,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Sales and partnerships",
-   "days_open": 230,
+   "days_open": 231,
    "skills": [],
    "words": 586
   },
@@ -176,7 +176,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 142,
+   "days_open": 143,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -197,7 +197,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "General application",
-   "days_open": 31,
+   "days_open": 32,
    "skills": [],
    "words": 269
   },
@@ -217,7 +217,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 100,
+   "days_open": 101,
    "skills": [],
    "words": 768
   },
@@ -233,7 +233,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Product",
-   "days_open": 45,
+   "days_open": 46,
    "skills": [],
    "words": 614
   },
@@ -253,9 +253,38 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 41,
+   "days_open": 42,
    "skills": [],
    "words": 755
+  },
+  {
+   "id": "ab-aiuc-5fe6c9f8-495d-4713-acb0-0dcc16351b7a",
+   "title": "IT Specialist",
+   "url": "https://jobs.ashbyhq.com/aiuc/5fe6c9f8-495d-4713-acb0-0dcc16351b7a",
+   "location": "San Francisco",
+   "team": "Operations",
+   "published": "2026-12-08T00:17:08.277000+00:00",
+   "salary": {
+    "min": 125000,
+    "max": 175000,
+    "currency": "USD"
+   },
+   "remote": false,
+   "org": "AIUC",
+   "group": "Safety-focused company",
+   "category": "Operations",
+   "days_open": 0,
+   "skills": [
+    "Building processes and systems",
+    "Finance and budgeting",
+    "People and HR",
+    "Events and logistics",
+    "Legal and compliance",
+    "Project management",
+    "Tools (Notion, Airtable, Asana)",
+    "Office and workplace"
+   ],
+   "words": 760
   },
   {
    "id": "ab-aiuc-e5562de9-3f35-4920-86cb-5a189bbee3cf",
@@ -273,7 +302,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Communications",
-   "days_open": 25,
+   "days_open": 26,
    "skills": [],
    "words": 424
   },
@@ -289,7 +318,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 19,
+   "days_open": 20,
    "skills": [
     "People and HR",
     "Working with stakeholders"
@@ -312,7 +341,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 228,
+   "days_open": 229,
    "skills": [],
    "words": 363
   },
@@ -332,7 +361,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 34,
+   "days_open": 35,
    "skills": [],
    "words": 671
   },
@@ -352,7 +381,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Sales and partnerships",
-   "days_open": 21,
+   "days_open": 22,
    "skills": [],
    "words": 494
   },
@@ -372,7 +401,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Research",
-   "days_open": 81,
+   "days_open": 82,
    "skills": [],
    "words": 726
   },
@@ -392,7 +421,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 47,
+   "days_open": 48,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -418,7 +447,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 13,
+   "days_open": 14,
    "skills": [
     "Building processes and systems",
     "Hiring and recruiting",
@@ -442,7 +471,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 33,
+   "days_open": 34,
    "skills": [
     "Building processes and systems",
     "Hiring and recruiting",
@@ -466,7 +495,7 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "Sales and partnerships",
-   "days_open": 69,
+   "days_open": 70,
    "skills": [],
    "words": 679
   },
@@ -486,37 +515,9 @@
    "org": "AIUC",
    "group": "Safety-focused company",
    "category": "General application",
-   "days_open": 234,
+   "days_open": 235,
    "skills": [],
    "words": 262
-  },
-  {
-   "id": "ab-aiuc-5fe6c9f8-495d-4713-acb0-0dcc16351b7a",
-   "title": "Workplace Specialist",
-   "url": "https://jobs.ashbyhq.com/aiuc/5fe6c9f8-495d-4713-acb0-0dcc16351b7a",
-   "location": "San Francisco",
-   "team": "Operations",
-   "published": "2026-09-29T22:57:19.009000+00:00",
-   "salary": {
-    "min": 90000,
-    "max": 120000,
-    "currency": "USD"
-   },
-   "remote": false,
-   "org": "AIUC",
-   "group": "Safety-focused company",
-   "category": "Operations",
-   "days_open": 68,
-   "skills": [
-    "Building processes and systems",
-    "Hiring and recruiting",
-    "People and HR",
-    "Events and logistics",
-    "Legal and compliance",
-    "Tools (Notion, Airtable, Asana)",
-    "Office and workplace"
-   ],
-   "words": 746
   },
   {
    "id": "gh-anthropic-5183044008",
@@ -530,7 +531,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 241,
+   "days_open": 242,
    "skills": [],
    "words": 1907
   },
@@ -546,7 +547,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 227,
+   "days_open": 228,
    "skills": [],
    "words": 1510
   },
@@ -562,7 +563,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 30,
+   "days_open": 31,
    "skills": [],
    "words": 1221
   },
@@ -578,7 +579,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Communications",
-   "days_open": 61,
+   "days_open": 62,
    "skills": [],
    "words": 1178
   },
@@ -594,7 +595,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Communications",
-   "days_open": 49,
+   "days_open": 50,
    "skills": [],
    "words": 1475
   },
@@ -610,7 +611,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Communications",
-   "days_open": 52,
+   "days_open": 53,
    "skills": [],
    "words": 1497
   },
@@ -626,7 +627,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Communications",
-   "days_open": 51,
+   "days_open": 52,
    "skills": [],
    "words": 1558
   },
@@ -642,7 +643,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Communications",
-   "days_open": 5,
+   "days_open": 6,
    "skills": [],
    "words": 1461
   },
@@ -658,7 +659,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Communications",
-   "days_open": 109,
+   "days_open": 110,
    "skills": [],
    "words": 1417
   },
@@ -674,7 +675,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Communications",
-   "days_open": 5,
+   "days_open": 7,
    "skills": [],
    "words": 1409
   },
@@ -690,7 +691,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Communications",
-   "days_open": 17,
+   "days_open": 18,
    "skills": [],
    "words": 1585
   },
@@ -706,7 +707,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 96,
+   "days_open": 97,
    "skills": [],
    "words": 1019
   },
@@ -722,7 +723,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [],
    "words": 1755
   },
@@ -738,7 +739,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 43,
+   "days_open": 44,
    "skills": [],
    "words": 1311
   },
@@ -754,7 +755,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 6,
+   "days_open": 7,
    "skills": [],
    "words": 1011
   },
@@ -770,7 +771,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 37,
+   "days_open": 38,
    "skills": [],
    "words": 1571
   },
@@ -786,7 +787,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 179,
+   "days_open": 180,
    "skills": [],
    "words": 1234
   },
@@ -802,7 +803,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Other",
-   "days_open": 24,
+   "days_open": 25,
    "skills": [],
    "words": 1235
   },
@@ -818,7 +819,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Other",
-   "days_open": 4,
+   "days_open": 5,
    "skills": [],
    "words": 1486
   },
@@ -834,7 +835,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 423,
+   "days_open": 424,
    "skills": [],
    "words": 1007
   },
@@ -850,7 +851,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 138,
+   "days_open": 139,
    "skills": [],
    "words": 1157
   },
@@ -866,7 +867,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 68,
+   "days_open": 69,
    "skills": [],
    "words": 1362
   },
@@ -882,7 +883,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [],
    "words": 1339
   },
@@ -898,7 +899,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 61,
+   "days_open": 62,
    "skills": [],
    "words": 1395
   },
@@ -914,7 +915,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 107,
+   "days_open": 108,
    "skills": [],
    "words": 1214
   },
@@ -930,7 +931,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 48,
+   "days_open": 49,
    "skills": [
     "Legal and compliance",
     "Project management",
@@ -952,7 +953,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Communications",
-   "days_open": 72,
+   "days_open": 73,
    "skills": [],
    "words": 1108
   },
@@ -968,7 +969,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 76,
+   "days_open": 77,
    "skills": [
     "Building processes and systems",
     "Events and logistics",
@@ -990,7 +991,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 5,
+   "days_open": 6,
    "skills": [],
    "words": 1172
   },
@@ -1006,7 +1007,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 5,
+   "days_open": 6,
    "skills": [],
    "words": 1141
   },
@@ -1022,7 +1023,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [],
    "words": 1481
   },
@@ -1038,7 +1039,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 31,
+   "days_open": 32,
    "skills": [],
    "words": 1570
   },
@@ -1054,7 +1055,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 54,
+   "days_open": 55,
    "skills": [
     "Hiring and recruiting",
     "Events and logistics",
@@ -1076,7 +1077,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [],
    "words": 1121
   },
@@ -1092,7 +1093,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 601,
+   "days_open": 602,
    "skills": [],
    "words": 1250
   },
@@ -1108,7 +1109,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 20,
+   "days_open": 21,
    "skills": [],
    "words": 1279
   },
@@ -1124,9 +1125,25 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 394,
+   "days_open": 395,
    "skills": [],
    "words": 1397
+  },
+  {
+   "id": "gh-anthropic-5503602008",
+   "title": "Research Engineer, Visual Safety",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503602008",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "team": "AI Research & Engineering",
+   "published": "2026-12-07T22:43:11+00:00",
+   "salary": null,
+   "remote": false,
+   "org": "Anthropic (safety and policy teams)",
+   "group": "Frontier lab",
+   "category": "Research",
+   "days_open": 0,
+   "skills": [],
+   "words": 1061
   },
   {
    "id": "gh-anthropic-4980427008",
@@ -1140,7 +1157,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 394,
+   "days_open": 395,
    "skills": [],
    "words": 1396
   },
@@ -1156,7 +1173,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 327,
+   "days_open": 328,
    "skills": [],
    "words": 1309
   },
@@ -1172,7 +1189,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 146,
+   "days_open": 147,
    "skills": [],
    "words": 1150
   },
@@ -1188,7 +1205,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 3,
+   "days_open": 4,
    "skills": [],
    "words": 1347
   },
@@ -1204,7 +1221,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [],
    "words": 1370
   },
@@ -1220,7 +1237,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 149,
+   "days_open": 150,
    "skills": [],
    "words": 1130
   },
@@ -1236,7 +1253,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [],
    "words": 1251
   },
@@ -1252,7 +1269,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 3,
+   "days_open": 4,
    "skills": [],
    "words": 1340
   },
@@ -1268,7 +1285,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 12,
+   "days_open": 13,
    "skills": [],
    "words": 1233
   },
@@ -1284,7 +1301,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Other",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [],
    "words": 1689
   },
@@ -1300,7 +1317,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 58,
+   "days_open": 59,
    "skills": [],
    "words": 1088
   },
@@ -1316,7 +1333,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 74,
+   "days_open": 75,
    "skills": [],
    "words": 1145
   },
@@ -1332,7 +1349,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 286,
+   "days_open": 287,
    "skills": [],
    "words": 1011
   },
@@ -1348,7 +1365,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 69,
+   "days_open": 70,
    "skills": [],
    "words": 1187
   },
@@ -1364,7 +1381,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 74,
+   "days_open": 75,
    "skills": [],
    "words": 959
   },
@@ -1380,7 +1397,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 82,
+   "days_open": 83,
    "skills": [],
    "words": 1103
   },
@@ -1396,7 +1413,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 88,
+   "days_open": 89,
    "skills": [],
    "words": 1151
   },
@@ -1412,7 +1429,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 88,
+   "days_open": 89,
    "skills": [],
    "words": 1045
   },
@@ -1428,7 +1445,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 149,
+   "days_open": 150,
    "skills": [],
    "words": 1127
   },
@@ -1444,7 +1461,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 47,
+   "days_open": 48,
    "skills": [],
    "words": 1315
   },
@@ -1460,7 +1477,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 418,
+   "days_open": 419,
    "skills": [],
    "words": 1021
   },
@@ -1476,7 +1493,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 114,
+   "days_open": 115,
    "skills": [],
    "words": 1191
   },
@@ -1492,7 +1509,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 27,
+   "days_open": 28,
    "skills": [],
    "words": 1243
   },
@@ -1508,7 +1525,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 146,
+   "days_open": 147,
    "skills": [],
    "words": 1216
   },
@@ -1524,7 +1541,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 319,
+   "days_open": 320,
    "skills": [],
    "words": 983
   },
@@ -1540,7 +1557,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Other",
-   "days_open": 69,
+   "days_open": 70,
    "skills": [],
    "words": 1454
   },
@@ -1556,7 +1573,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Other",
-   "days_open": 327,
+   "days_open": 328,
    "skills": [],
    "words": 1218
   },
@@ -1572,7 +1589,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Other",
-   "days_open": 327,
+   "days_open": 328,
    "skills": [],
    "words": 1161
   },
@@ -1588,7 +1605,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 46,
+   "days_open": 47,
    "skills": [
     "Building processes and systems",
     "Events and logistics",
@@ -1610,7 +1627,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 305,
+   "days_open": 306,
    "skills": [
     "Building processes and systems",
     "Events and logistics",
@@ -1632,7 +1649,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "General application",
-   "days_open": 615,
+   "days_open": 616,
    "skills": [],
    "words": 1175
   },
@@ -1648,7 +1665,7 @@
    "org": "Anthropic (safety and policy teams)",
    "group": "Frontier lab",
    "category": "General application",
-   "days_open": 394,
+   "days_open": 395,
    "skills": [],
    "words": 1602
   },
@@ -1664,7 +1681,7 @@
    "org": "Apollo Research",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 100,
+   "days_open": 101,
    "skills": [],
    "words": 1286
   },
@@ -1684,7 +1701,7 @@
    "org": "Apollo Research",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 73,
+   "days_open": 74,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -1702,14 +1719,14 @@
    "title": "Founding Account Executive (Product - Watcher)",
    "url": "https://jobs.lever.co/apolloresearch/008a594d-0b50-4f15-be9d-ad0a44767cb3",
    "location": "London & San Francisco",
-   "team": "Product",
+   "team": "Monitoring & Product",
    "published": "2026-10-23T17:54:10.688000+00:00",
    "salary": null,
    "remote": false,
    "org": "Apollo Research",
    "group": "Research and evaluations",
    "category": "Sales and partnerships",
-   "days_open": 44,
+   "days_open": 45,
    "skills": [],
    "words": 1646
   },
@@ -1718,14 +1735,14 @@
    "title": "GTM Associate (Product - Watcher)",
    "url": "https://jobs.lever.co/apolloresearch/df8439d2-b43e-4136-94d9-d9071f9327a2",
    "location": "London",
-   "team": "Product",
+   "team": "Monitoring & Product",
    "published": "2026-10-23T17:42:12.774000+00:00",
    "salary": null,
    "remote": false,
    "org": "Apollo Research",
    "group": "Research and evaluations",
    "category": "Sales and partnerships",
-   "days_open": 44,
+   "days_open": 45,
    "skills": [],
    "words": 1586
   },
@@ -1741,7 +1758,7 @@
    "org": "Apollo Research",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 37,
+   "days_open": 38,
    "skills": [],
    "words": 1671
   },
@@ -1757,7 +1774,7 @@
    "org": "Apollo Research",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 6,
+   "days_open": 7,
    "skills": [
     "Finance and budgeting",
     "Events and logistics",
@@ -1774,14 +1791,14 @@
    "title": "Research Scientist (Control)",
    "url": "https://jobs.lever.co/apolloresearch/24d016aa-5a19-4976-8936-af2fbf748000",
    "location": "London & San Francisco",
-   "team": "Product",
+   "team": "Monitoring & Product",
    "published": "2026-09-01T08:31:40.302000+00:00",
    "salary": null,
    "remote": false,
    "org": "Apollo Research",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 97,
+   "days_open": 98,
    "skills": [],
    "words": 1380
   },
@@ -1797,9 +1814,25 @@
    "org": "Apollo Research",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 37,
+   "days_open": 38,
    "skills": [],
    "words": 1483
+  },
+  {
+   "id": "lv-apolloresearch-1f25075a-e4e3-4975-a970-0869fe70b909",
+   "title": "Research Scientist/Engineer, AI Monitoring",
+   "url": "https://jobs.lever.co/apolloresearch/1f25075a-e4e3-4975-a970-0869fe70b909",
+   "location": "London & San Francisco",
+   "team": "Monitoring & Product",
+   "published": "2026-12-08T08:43:46.606000+00:00",
+   "salary": null,
+   "remote": false,
+   "org": "Apollo Research",
+   "group": "Research and evaluations",
+   "category": "Research",
+   "days_open": 0,
+   "skills": [],
+   "words": 1566
   },
   {
    "id": "lv-apolloresearch-855f584d-08dd-4845-93b8-dbeb6737707d",
@@ -1813,7 +1846,7 @@
    "org": "Apollo Research",
    "group": "Research and evaluations",
    "category": "Engineering",
-   "days_open": 100,
+   "days_open": 101,
    "skills": [],
    "words": 1369
   },
@@ -1829,7 +1862,7 @@
    "org": "Apollo Research",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 5,
+   "days_open": 6,
    "skills": [
     "Building processes and systems",
     "Hiring and recruiting",
@@ -1854,7 +1887,7 @@
    "org": "BlueDot Impact",
    "group": "Field-building",
    "category": "General application",
-   "days_open": 310,
+   "days_open": 311,
    "skills": [],
    "words": 1
   },
@@ -1874,7 +1907,7 @@
    "org": "BlueDot Impact",
    "group": "Field-building",
    "category": "Operations",
-   "days_open": 12,
+   "days_open": 13,
    "skills": [],
    "words": 1
   },
@@ -1894,7 +1927,7 @@
    "org": "BlueDot Impact",
    "group": "Field-building",
    "category": "Operations",
-   "days_open": 12,
+   "days_open": 13,
    "skills": [],
    "words": 1
   },
@@ -1914,7 +1947,7 @@
    "org": "BlueDot Impact",
    "group": "Field-building",
    "category": "Operations",
-   "days_open": 12,
+   "days_open": 13,
    "skills": [],
    "words": 1
   },
@@ -1934,7 +1967,7 @@
    "org": "BlueDot Impact",
    "group": "Field-building",
    "category": "Operations",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [],
    "words": 1
   },
@@ -1950,7 +1983,7 @@
    "org": "Coefficient Giving",
    "group": "Funder",
    "category": "General application",
-   "days_open": 1754,
+   "days_open": 1755,
    "skills": [],
    "words": 204
   },
@@ -1966,7 +1999,7 @@
    "org": "Eleos AI",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 191,
+   "days_open": 193,
    "skills": [],
    "words": 705
   },
@@ -1986,7 +2019,7 @@
    "org": "Epoch AI",
    "group": "Research and evaluations",
    "category": "Communications",
-   "days_open": 174,
+   "days_open": 175,
    "skills": [],
    "words": 861
   },
@@ -2002,7 +2035,7 @@
    "org": "Epoch AI",
    "group": "Research and evaluations",
    "category": "General application",
-   "days_open": 431,
+   "days_open": 432,
    "skills": [],
    "words": 439
   },
@@ -2018,7 +2051,7 @@
    "org": "Epoch AI",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 26,
+   "days_open": 27,
    "skills": [],
    "words": 784
   },
@@ -2034,7 +2067,7 @@
    "org": "Epoch AI",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 257,
+   "days_open": 259,
    "skills": [],
    "words": 1110
   },
@@ -2050,7 +2083,7 @@
    "org": "Epoch AI",
    "group": "Research and evaluations",
    "category": "Other",
-   "days_open": 109,
+   "days_open": 110,
    "skills": [],
    "words": 1003
   },
@@ -2070,7 +2103,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Communications",
-   "days_open": 5,
+   "days_open": 6,
    "skills": [],
    "words": 1043
   },
@@ -2086,7 +2119,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "General application",
-   "days_open": 597,
+   "days_open": 598,
    "skills": [],
    "words": 301
   },
@@ -2106,7 +2139,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Policy and governance",
-   "days_open": 11,
+   "days_open": 12,
    "skills": [],
    "words": 1803
   },
@@ -2126,7 +2159,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Engineering",
-   "days_open": 25,
+   "days_open": 26,
    "skills": [],
    "words": 2584
   },
@@ -2146,7 +2179,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 86,
+   "days_open": 87,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -2174,7 +2207,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Other",
-   "days_open": 207,
+   "days_open": 208,
    "skills": [],
    "words": 2143
   },
@@ -2194,7 +2227,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Other",
-   "days_open": 17,
+   "days_open": 18,
    "skills": [],
    "words": 2083
   },
@@ -2214,7 +2247,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 4,
+   "days_open": 5,
    "skills": [],
    "words": 607
   },
@@ -2234,7 +2267,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 342,
+   "days_open": 343,
    "skills": [],
    "words": 1118
   },
@@ -2254,7 +2287,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 60,
+   "days_open": 61,
    "skills": [],
    "words": 1876
   },
@@ -2274,7 +2307,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 89,
+   "days_open": 90,
    "skills": [],
    "words": 1870
   },
@@ -2294,7 +2327,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 69,
+   "days_open": 70,
    "skills": [],
    "words": 1343
   },
@@ -2314,7 +2347,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Communications",
-   "days_open": 33,
+   "days_open": 34,
    "skills": [],
    "words": 894
   },
@@ -2334,7 +2367,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Other",
-   "days_open": 163,
+   "days_open": 164,
    "skills": [],
    "words": 1563
   },
@@ -2354,7 +2387,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 163,
+   "days_open": 164,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -2383,7 +2416,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 32,
+   "days_open": 33,
    "skills": [],
    "words": 1086
   },
@@ -2403,7 +2436,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 33,
+   "days_open": 34,
    "skills": [],
    "words": 1108
   },
@@ -2423,7 +2456,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Engineering",
-   "days_open": 58,
+   "days_open": 59,
    "skills": [],
    "words": 1378
   },
@@ -2443,7 +2476,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 19,
+   "days_open": 20,
    "skills": [
     "Hiring and recruiting",
     "People and HR",
@@ -2470,7 +2503,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 76,
+   "days_open": 77,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -2500,7 +2533,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Communications",
-   "days_open": 24,
+   "days_open": 25,
    "skills": [],
    "words": 1074
   },
@@ -2520,7 +2553,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Engineering",
-   "days_open": 58,
+   "days_open": 59,
    "skills": [],
    "words": 1477
   },
@@ -2540,7 +2573,7 @@
    "org": "FAR.AI",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 139,
+   "days_open": 140,
    "skills": [
     "Building processes and systems",
     "Hiring and recruiting",
@@ -2550,22 +2583,6 @@
     "Strategy and planning"
    ],
    "words": 1126
-  },
-  {
-   "id": "gh-goodfire-5282650008",
-   "title": "Account Executive, High Tech",
-   "url": "https://job-boards.greenhouse.io/goodfire/jobs/5282650008",
-   "location": "San Francisco, CA",
-   "team": "GTM",
-   "published": "2026-06-26T00:51:22+00:00",
-   "salary": null,
-   "remote": false,
-   "org": "Goodfire",
-   "group": "Safety-focused company",
-   "category": "Sales and partnerships",
-   "days_open": 164,
-   "skills": [],
-   "words": 785
   },
   {
    "id": "gh-goodfire-4499050008",
@@ -2579,7 +2596,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 688,
+   "days_open": 689,
    "skills": [
     "Hiring and recruiting",
     "Events and logistics",
@@ -2601,7 +2618,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Other",
-   "days_open": 72,
+   "days_open": 73,
    "skills": [],
    "words": 664
   },
@@ -2617,7 +2634,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 131,
+   "days_open": 132,
    "skills": [
     "People and HR",
     "Events and logistics",
@@ -2625,27 +2642,6 @@
     "Office and workplace"
    ],
    "words": 693
-  },
-  {
-   "id": "gh-goodfire-5253334008",
-   "title": "GTM Recruiter",
-   "url": "https://job-boards.greenhouse.io/goodfire/jobs/5253334008",
-   "location": "San Francisco, CA",
-   "team": "People",
-   "published": "2026-06-10T03:18:09+00:00",
-   "salary": null,
-   "remote": false,
-   "org": "Goodfire",
-   "group": "Safety-focused company",
-   "category": "Operations",
-   "days_open": 180,
-   "skills": [
-    "Building processes and systems",
-    "Hiring and recruiting",
-    "Working with stakeholders",
-    "Clear writing"
-   ],
-   "words": 783
   },
   {
    "id": "gh-goodfire-4103718008",
@@ -2659,7 +2655,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "General application",
-   "days_open": 844,
+   "days_open": 845,
    "skills": [],
    "words": 470
   },
@@ -2675,7 +2671,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "General application",
-   "days_open": 550,
+   "days_open": 551,
    "skills": [],
    "words": 513
   },
@@ -2691,7 +2687,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Communications",
-   "days_open": 58,
+   "days_open": 59,
    "skills": [],
    "words": 707
   },
@@ -2707,7 +2703,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 103,
+   "days_open": 104,
    "skills": [
     "Building processes and systems",
     "Hiring and recruiting",
@@ -2728,7 +2724,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 367,
+   "days_open": 368,
    "skills": [],
    "words": 664
   },
@@ -2744,7 +2740,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Research",
-   "days_open": 552,
+   "days_open": 553,
    "skills": [],
    "words": 646
   },
@@ -2760,7 +2756,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 31,
+   "days_open": 32,
    "skills": [],
    "words": 707
   },
@@ -2776,7 +2772,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 88,
+   "days_open": 89,
    "skills": [
     "Building processes and systems",
     "People and HR",
@@ -2798,7 +2794,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Communications",
-   "days_open": 236,
+   "days_open": 237,
    "skills": [],
    "words": 846
   },
@@ -2814,7 +2810,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Research",
-   "days_open": 688,
+   "days_open": 689,
    "skills": [],
    "words": 653
   },
@@ -2830,7 +2826,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 87,
+   "days_open": 88,
    "skills": [
     "Legal and compliance",
     "Grants and fundraising"
@@ -2849,7 +2845,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 335,
+   "days_open": 336,
    "skills": [
     "Building processes and systems",
     "Hiring and recruiting",
@@ -2869,7 +2865,7 @@
    "org": "Goodfire",
    "group": "Safety-focused company",
    "category": "Other",
-   "days_open": 143,
+   "days_open": 144,
    "skills": [],
    "words": 689
   },
@@ -2885,7 +2881,7 @@
    "org": "Haize Labs",
    "group": "Safety-focused company",
    "category": "Research",
-   "days_open": 886,
+   "days_open": 887,
    "skills": [],
    "words": 283
   },
@@ -2901,7 +2897,7 @@
    "org": "Haize Labs",
    "group": "Safety-focused company",
    "category": "Product",
-   "days_open": 605,
+   "days_open": 606,
    "skills": [],
    "words": 261
   },
@@ -2917,7 +2913,7 @@
    "org": "Haize Labs",
    "group": "Safety-focused company",
    "category": "Research",
-   "days_open": 886,
+   "days_open": 887,
    "skills": [],
    "words": 476
   },
@@ -2933,7 +2929,7 @@
    "org": "Haize Labs",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 571,
+   "days_open": 572,
    "skills": [],
    "words": 418
   },
@@ -2949,7 +2945,7 @@
    "org": "Haize Labs",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 605,
+   "days_open": 606,
    "skills": [],
    "words": 630
   },
@@ -2965,7 +2961,7 @@
    "org": "Haize Labs",
    "group": "Safety-focused company",
    "category": "Other",
-   "days_open": 249,
+   "days_open": 250,
    "skills": [],
    "words": 438
   },
@@ -2981,7 +2977,7 @@
    "org": "Irregular",
    "group": "Safety-focused company",
    "category": "Research",
-   "days_open": 76,
+   "days_open": 78,
    "skills": [],
    "words": 269
   },
@@ -2997,7 +2993,7 @@
    "org": "Irregular",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 4,
+   "days_open": 5,
    "skills": [
     "Hiring and recruiting",
     "People and HR",
@@ -3018,7 +3014,7 @@
    "org": "Irregular",
    "group": "Safety-focused company",
    "category": "Research",
-   "days_open": 503,
+   "days_open": 504,
    "skills": [],
    "words": 371
   },
@@ -3034,7 +3030,7 @@
    "org": "Irregular",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 45,
+   "days_open": 46,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -3059,7 +3055,7 @@
    "org": "Irregular",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 37,
+   "days_open": 38,
    "skills": [
     "Finance and budgeting",
     "Events and logistics",
@@ -3081,7 +3077,7 @@
    "org": "Irregular",
    "group": "Safety-focused company",
    "category": "Research",
-   "days_open": 180,
+   "days_open": 181,
    "skills": [],
    "words": 344
   },
@@ -3097,7 +3093,7 @@
    "org": "Irregular",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 300,
+   "days_open": 301,
    "skills": [],
    "words": 417
   },
@@ -3113,7 +3109,7 @@
    "org": "Irregular",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 188,
+   "days_open": 189,
    "skills": [],
    "words": 327
   },
@@ -3129,7 +3125,7 @@
    "org": "Irregular",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 375,
+   "days_open": 376,
    "skills": [],
    "words": 312
   },
@@ -3145,7 +3141,7 @@
    "org": "Irregular",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 13,
+   "days_open": 14,
    "skills": [
     "Building processes and systems",
     "Hiring and recruiting",
@@ -3165,7 +3161,7 @@
    "org": "Irregular",
    "group": "Safety-focused company",
    "category": "Policy and governance",
-   "days_open": 503,
+   "days_open": 504,
    "skills": [],
    "words": 252
   },
@@ -3181,7 +3177,7 @@
    "org": "Irregular",
    "group": "Safety-focused company",
    "category": "General application",
-   "days_open": 447,
+   "days_open": 448,
    "skills": [],
    "words": 73
   },
@@ -3197,7 +3193,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 40,
+   "days_open": 41,
    "skills": [
     "Finance and budgeting",
     "Legal and compliance",
@@ -3220,7 +3216,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Other",
-   "days_open": 201,
+   "days_open": 202,
    "skills": [],
    "words": 952
   },
@@ -3236,7 +3232,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "General application",
-   "days_open": 30,
+   "days_open": 31,
    "skills": [],
    "words": 329
   },
@@ -3252,7 +3248,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 6,
+   "days_open": 7,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -3274,7 +3270,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "General application",
-   "days_open": 185,
+   "days_open": 186,
    "skills": [],
    "words": 363
   },
@@ -3290,7 +3286,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Engineering",
-   "days_open": 179,
+   "days_open": 180,
    "skills": [],
    "words": 602
   },
@@ -3306,7 +3302,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 198,
+   "days_open": 199,
    "skills": [],
    "words": 782
   },
@@ -3322,7 +3318,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 32,
+   "days_open": 33,
    "skills": [
     "Building processes and systems",
     "Hiring and recruiting",
@@ -3347,7 +3343,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Engineering",
-   "days_open": 88,
+   "days_open": 89,
    "skills": [],
    "words": 685
   },
@@ -3363,7 +3359,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Engineering",
-   "days_open": 311,
+   "days_open": 312,
    "skills": [],
    "words": 533
   },
@@ -3379,7 +3375,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Engineering",
-   "days_open": 19,
+   "days_open": 20,
    "skills": [],
    "words": 773
   },
@@ -3395,7 +3391,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 551,
+   "days_open": 553,
    "skills": [],
    "words": 465
   },
@@ -3411,7 +3407,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 551,
+   "days_open": 553,
    "skills": [],
    "words": 605
   },
@@ -3427,7 +3423,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Policy and governance",
-   "days_open": 61,
+   "days_open": 62,
    "skills": [],
    "words": 758
   },
@@ -3443,7 +3439,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Communications",
-   "days_open": 164,
+   "days_open": 165,
    "skills": [],
    "words": 912
   },
@@ -3459,7 +3455,7 @@
    "org": "LawZero",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 80,
+   "days_open": 81,
    "skills": [
     "Hiring and recruiting",
     "People and HR",
@@ -3484,7 +3480,7 @@
    "org": "Lucid Computing",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 3,
+   "days_open": 4,
    "skills": [],
    "words": 704
   },
@@ -3500,7 +3496,7 @@
    "org": "Lucid Computing",
    "group": "Safety-focused company",
    "category": "General application",
-   "days_open": 96,
+   "days_open": 97,
    "skills": [],
    "words": 147
   },
@@ -3520,7 +3516,7 @@
    "org": "Lucid Computing",
    "group": "Safety-focused company",
    "category": "Research",
-   "days_open": 73,
+   "days_open": 74,
    "skills": [],
    "words": 374
   },
@@ -3540,7 +3536,7 @@
    "org": "Lucid Computing",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [
     "Hiring and recruiting",
     "People and HR"
@@ -3563,7 +3559,7 @@
    "org": "Lucid Computing",
    "group": "Safety-focused company",
    "category": "Policy and governance",
-   "days_open": 80,
+   "days_open": 81,
    "skills": [],
    "words": 658
   },
@@ -3583,7 +3579,7 @@
    "org": "Lucid Computing",
    "group": "Safety-focused company",
    "category": "Operations",
-   "days_open": 3,
+   "days_open": 4,
    "skills": [
     "Building processes and systems",
     "People and HR",
@@ -3608,7 +3604,7 @@
    "org": "Lucid Computing",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 121,
+   "days_open": 122,
    "skills": [],
    "words": 444
   },
@@ -3628,7 +3624,7 @@
    "org": "Lucid Computing",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 80,
+   "days_open": 81,
    "skills": [],
    "words": 838
   },
@@ -3648,7 +3644,7 @@
    "org": "Lucid Computing",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 3,
+   "days_open": 4,
    "skills": [],
    "words": 445
   },
@@ -3668,7 +3664,7 @@
    "org": "Lucid Computing",
    "group": "Safety-focused company",
    "category": "Policy and governance",
-   "days_open": 48,
+   "days_open": 49,
    "skills": [],
    "words": 798
   },
@@ -3688,7 +3684,7 @@
    "org": "Lucid Computing",
    "group": "Safety-focused company",
    "category": "Engineering",
-   "days_open": 95,
+   "days_open": 96,
    "skills": [],
    "words": 561
   },
@@ -3696,7 +3692,7 @@
    "id": "lv-metr-f3a6db11-7fd1-48e4-af42-20aad1ded72d",
    "title": "General Expression of Interest",
    "url": "https://jobs.lever.co/metr/f3a6db11-7fd1-48e4-af42-20aad1ded72d",
-   "location": "Berkeley",
+   "location": "San Francisco Bay Area",
    "team": "Expressions of Interest",
    "published": "2023-01-18T21:09:43.365000+00:00",
    "salary": null,
@@ -3704,7 +3700,7 @@
    "org": "METR",
    "group": "Research and evaluations",
    "category": "General application",
-   "days_open": 1418,
+   "days_open": 1419,
    "skills": [],
    "words": 805
   },
@@ -3712,7 +3708,7 @@
    "id": "lv-metr-a25c768b-bd47-4035-9320-59f164f2338a",
    "title": "Head of Development",
    "url": "https://jobs.lever.co/metr/a25c768b-bd47-4035-9320-59f164f2338a",
-   "location": "Berkeley",
+   "location": "San Francisco Bay Area",
    "team": "Operations",
    "published": "2026-11-16T21:04:04.460000+00:00",
    "salary": {
@@ -3724,7 +3720,7 @@
    "org": "METR",
    "group": "Research and evaluations",
    "category": "Other",
-   "days_open": 20,
+   "days_open": 21,
    "skills": [],
    "words": 749
   },
@@ -3732,7 +3728,7 @@
    "id": "lv-metr-b13ea10e-b4f7-4429-b7fe-71970597d1cd",
    "title": "Head of People",
    "url": "https://jobs.lever.co/metr/b13ea10e-b4f7-4429-b7fe-71970597d1cd",
-   "location": "Berkeley",
+   "location": "San Francisco Bay Area",
    "team": "Operations",
    "published": "2026-10-07T02:00:27.448000+00:00",
    "salary": {
@@ -3744,7 +3740,7 @@
    "org": "METR",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 61,
+   "days_open": 62,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -3762,7 +3758,7 @@
    "id": "lv-metr-0d183dce-e9f8-4b0e-8fa5-7218ce6c970e",
    "title": "Member of Operations Staff, Senior Executive Assistant",
    "url": "https://jobs.lever.co/metr/0d183dce-e9f8-4b0e-8fa5-7218ce6c970e",
-   "location": "Berkeley",
+   "location": "San Francisco Bay Area",
    "team": "Operations",
    "published": "2026-09-10T21:04:31.684000+00:00",
    "salary": {
@@ -3774,7 +3770,7 @@
    "org": "METR",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 87,
+   "days_open": 88,
    "skills": [
     "Events and logistics",
     "Tools (Notion, Airtable, Asana)",
@@ -3799,7 +3795,7 @@
    "org": "METR",
    "group": "Research and evaluations",
    "category": "Policy and governance",
-   "days_open": 157,
+   "days_open": 158,
    "skills": [],
    "words": 673
   },
@@ -3807,7 +3803,7 @@
    "id": "lv-metr-69792e29-e72c-44a2-8305-82cb40ab17c5",
    "title": "Member of Technical Staff, Embedded Assessments",
    "url": "https://jobs.lever.co/metr/69792e29-e72c-44a2-8305-82cb40ab17c5",
-   "location": "Berkeley",
+   "location": "San Francisco Bay Area",
    "team": "Engineering & Research",
    "published": "2026-07-19T23:24:00.656000+00:00",
    "salary": {
@@ -3819,15 +3815,15 @@
    "org": "METR",
    "group": "Research and evaluations",
    "category": "Engineering",
-   "days_open": 140,
+   "days_open": 141,
    "skills": [],
-   "words": 737
+   "words": 750
   },
   {
    "id": "lv-metr-c6623000-45be-4525-b614-aecccd1a9097",
    "title": "Recruiter",
    "url": "https://jobs.lever.co/metr/c6623000-45be-4525-b614-aecccd1a9097",
-   "location": "Berkeley",
+   "location": "San Francisco Bay Area",
    "team": "Operations",
    "published": "2026-11-20T01:50:56.489000+00:00",
    "salary": {
@@ -3839,7 +3835,7 @@
    "org": "METR",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 17,
+   "days_open": 18,
    "skills": [
     "Building processes and systems",
     "Hiring and recruiting",
@@ -3863,7 +3859,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 22,
+   "days_open": 23,
    "skills": [],
    "words": 814
   },
@@ -3883,7 +3879,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 17,
+   "days_open": 18,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -3911,7 +3907,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 33,
+   "days_open": 34,
    "skills": [
     "Building processes and systems",
     "Events and logistics",
@@ -3937,7 +3933,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 97,
+   "days_open": 98,
    "skills": [
     "Building processes and systems",
     "People and HR",
@@ -3965,7 +3961,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 16,
+   "days_open": 17,
    "skills": [],
    "words": 833
   },
@@ -3985,7 +3981,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 30,
+   "days_open": 31,
    "skills": [],
    "words": 976
   },
@@ -4005,7 +4001,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 205,
+   "days_open": 206,
    "skills": [],
    "words": 789
   },
@@ -4025,7 +4021,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 163,
+   "days_open": 164,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -4052,7 +4048,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 3,
+   "days_open": 4,
    "skills": [
     "Building processes and systems",
     "Events and logistics",
@@ -4081,7 +4077,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [],
    "words": 757
   },
@@ -4101,7 +4097,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [],
    "words": 757
   },
@@ -4117,7 +4113,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 21,
+   "days_open": 22,
    "skills": [],
    "words": 1051
   },
@@ -4137,7 +4133,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 114,
+   "days_open": 115,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -4165,7 +4161,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 97,
+   "days_open": 98,
    "skills": [],
    "words": 1299
   },
@@ -4185,7 +4181,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 61,
+   "days_open": 62,
    "skills": [],
    "words": 930
   },
@@ -4205,7 +4201,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 17,
+   "days_open": 18,
    "skills": [],
    "words": 964
   },
@@ -4225,7 +4221,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 16,
+   "days_open": 17,
    "skills": [],
    "words": 886
   },
@@ -4245,7 +4241,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Policy and governance",
-   "days_open": 51,
+   "days_open": 52,
    "skills": [],
    "words": 718
   },
@@ -4265,7 +4261,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 23,
+   "days_open": 24,
    "skills": [
     "Working with stakeholders",
     "Clear writing"
@@ -4288,7 +4284,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Other",
-   "days_open": 27,
+   "days_open": 28,
    "skills": [],
    "words": 875
   },
@@ -4308,7 +4304,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 111,
+   "days_open": 112,
    "skills": [
     "Building processes and systems",
     "Project management",
@@ -4334,7 +4330,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 52,
+   "days_open": 53,
    "skills": [
     "Building processes and systems",
     "Project management",
@@ -4355,7 +4351,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 19,
+   "days_open": 20,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -4384,7 +4380,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Product",
-   "days_open": 5,
+   "days_open": 6,
    "skills": [],
    "words": 821
   },
@@ -4404,7 +4400,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Product",
-   "days_open": 17,
+   "days_open": 18,
    "skills": [],
    "words": 1068
   },
@@ -4424,7 +4420,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Product",
-   "days_open": 213,
+   "days_open": 214,
    "skills": [],
    "words": 704
   },
@@ -4444,7 +4440,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 12,
+   "days_open": 13,
    "skills": [],
    "words": 928
   },
@@ -4464,7 +4460,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 3,
+   "days_open": 4,
    "skills": [],
    "words": 928
   },
@@ -4480,7 +4476,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 424,
+   "days_open": 425,
    "skills": [],
    "words": 1349
   },
@@ -4500,7 +4496,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 16,
+   "days_open": 17,
    "skills": [],
    "words": 1312
   },
@@ -4520,7 +4516,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 3,
+   "days_open": 4,
    "skills": [],
    "words": 714
   },
@@ -4540,7 +4536,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Other",
-   "days_open": 110,
+   "days_open": 111,
    "skills": [],
    "words": 981
   },
@@ -4560,7 +4556,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 75,
+   "days_open": 76,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -4588,7 +4584,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 14,
+   "days_open": 15,
    "skills": [],
    "words": 880
   },
@@ -4608,7 +4604,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 76,
+   "days_open": 77,
    "skills": [
     "Finance and budgeting",
     "Project management",
@@ -4634,7 +4630,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 88,
+   "days_open": 89,
    "skills": [
     "Project management",
     "Working with stakeholders",
@@ -4658,7 +4654,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 38,
+   "days_open": 39,
    "skills": [
     "Project management",
     "Working with stakeholders",
@@ -4683,7 +4679,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 37,
+   "days_open": 38,
    "skills": [
     "Project management",
     "Working with stakeholders",
@@ -4707,7 +4703,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 46,
+   "days_open": 47,
    "skills": [],
    "words": 865
   },
@@ -4727,7 +4723,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 94,
+   "days_open": 95,
    "skills": [],
    "words": 816
   },
@@ -4747,7 +4743,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 94,
+   "days_open": 95,
    "skills": [],
    "words": 727
   },
@@ -4767,7 +4763,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 831,
+   "days_open": 832,
    "skills": [],
    "words": 926
   },
@@ -4787,7 +4783,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 124,
+   "days_open": 125,
    "skills": [],
    "words": 966
   },
@@ -4807,7 +4803,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 96,
+   "days_open": 97,
    "skills": [],
    "words": 685
   },
@@ -4827,7 +4823,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 16,
+   "days_open": 17,
    "skills": [],
    "words": 790
   },
@@ -4847,7 +4843,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 125,
+   "days_open": 126,
    "skills": [],
    "words": 844
   },
@@ -4867,7 +4863,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 119,
+   "days_open": 120,
    "skills": [],
    "words": 873
   },
@@ -4887,7 +4883,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 20,
+   "days_open": 21,
    "skills": [],
    "words": 937
   },
@@ -4907,7 +4903,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 45,
+   "days_open": 46,
    "skills": [],
    "words": 997
   },
@@ -4927,7 +4923,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 125,
+   "days_open": 126,
    "skills": [],
    "words": 782
   },
@@ -4947,7 +4943,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 121,
+   "days_open": 122,
    "skills": [],
    "words": 1046
   },
@@ -4967,7 +4963,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 677,
+   "days_open": 678,
    "skills": [],
    "words": 835
   },
@@ -4987,7 +4983,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 1292,
+   "days_open": 1293,
    "skills": [],
    "words": 907
   },
@@ -5007,7 +5003,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 6,
+   "days_open": 7,
    "skills": [],
    "words": 781
   },
@@ -5027,7 +5023,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 17,
+   "days_open": 18,
    "skills": [],
    "words": 834
   },
@@ -5047,7 +5043,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 3,
+   "days_open": 4,
    "skills": [],
    "words": 824
   },
@@ -5067,7 +5063,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 100,
+   "days_open": 101,
    "skills": [
     "Building processes and systems",
     "Events and logistics",
@@ -5092,7 +5088,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Communications",
-   "days_open": 143,
+   "days_open": 144,
    "skills": [],
    "words": 1300
   },
@@ -5112,7 +5108,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 27,
+   "days_open": 28,
    "skills": [
     "Legal and compliance",
     "Working with stakeholders"
@@ -5135,7 +5131,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 319,
+   "days_open": 320,
    "skills": [],
    "words": 731
   },
@@ -5155,7 +5151,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 107,
+   "days_open": 108,
    "skills": [],
    "words": 782
   },
@@ -5175,7 +5171,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 83,
+   "days_open": 84,
    "skills": [],
    "words": 1238
   },
@@ -5195,7 +5191,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 115,
+   "days_open": 116,
    "skills": [],
    "words": 821
   },
@@ -5215,7 +5211,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 908,
+   "days_open": 909,
    "skills": [],
    "words": 804
   },
@@ -5235,7 +5231,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [],
    "words": 737
   },
@@ -5255,7 +5251,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 97,
+   "days_open": 98,
    "skills": [],
    "words": 810
   },
@@ -5275,7 +5271,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Engineering",
-   "days_open": 181,
+   "days_open": 182,
    "skills": [],
    "words": 886
   },
@@ -5295,7 +5291,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Research",
-   "days_open": 2,
+   "days_open": 3,
    "skills": [],
    "words": 1079
   },
@@ -5315,7 +5311,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 23,
+   "days_open": 24,
    "skills": [
     "Building processes and systems",
     "Data and spreadsheets",
@@ -5339,7 +5335,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 110,
+   "days_open": 111,
    "skills": [
     "Building processes and systems",
     "Project management",
@@ -5365,7 +5361,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 100,
+   "days_open": 101,
    "skills": [
     "Building processes and systems",
     "Project management",
@@ -5393,7 +5389,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 38,
+   "days_open": 39,
    "skills": [
     "Building processes and systems",
     "People and HR",
@@ -5421,7 +5417,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 38,
+   "days_open": 39,
    "skills": [
     "Building processes and systems",
     "People and HR",
@@ -5446,7 +5442,7 @@
    "org": "OpenAI (safety and policy teams)",
    "group": "Frontier lab",
    "category": "Operations",
-   "days_open": 125,
+   "days_open": 126,
    "skills": [
     "Building processes and systems",
     "Legal and compliance",
@@ -5471,7 +5467,7 @@
    "org": "Pivotal Research",
    "group": "Field-building",
    "category": "Other",
-   "days_open": 29,
+   "days_open": 31,
    "skills": [],
    "words": 662
   },
@@ -5491,7 +5487,7 @@
    "org": "Pivotal Research",
    "group": "Field-building",
    "category": "Other",
-   "days_open": 29,
+   "days_open": 31,
    "skills": [],
    "words": 753
   },
@@ -5511,7 +5507,7 @@
    "org": "Pivotal Research",
    "group": "Field-building",
    "category": "Operations",
-   "days_open": 16,
+   "days_open": 17,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -5537,7 +5533,7 @@
    "org": "Pivotal Research",
    "group": "Field-building",
    "category": "Communications",
-   "days_open": 29,
+   "days_open": 31,
    "skills": [],
    "words": 617
   },
@@ -5557,7 +5553,7 @@
    "org": "Pivotal Research",
    "group": "Field-building",
    "category": "Operations",
-   "days_open": 29,
+   "days_open": 31,
    "skills": [
     "Building processes and systems",
     "People and HR",
@@ -5581,7 +5577,7 @@
    "org": "Pivotal Research",
    "group": "Field-building",
    "category": "Operations",
-   "days_open": 29,
+   "days_open": 31,
    "skills": [
     "Hiring and recruiting",
     "Finance and budgeting",
@@ -5607,7 +5603,7 @@
    "org": "Pivotal Research",
    "group": "Field-building",
    "category": "Research",
-   "days_open": 29,
+   "days_open": 31,
    "skills": [],
    "words": 829
   },
@@ -5627,7 +5623,7 @@
    "org": "Pivotal Research",
    "group": "Field-building",
    "category": "Research",
-   "days_open": 29,
+   "days_open": 31,
    "skills": [],
    "words": 768
   },
@@ -5647,7 +5643,7 @@
    "org": "Pivotal Research",
    "group": "Field-building",
    "category": "Operations",
-   "days_open": 29,
+   "days_open": 31,
    "skills": [
     "Hiring and recruiting",
     "Events and logistics",
@@ -5671,7 +5667,7 @@
    "org": "Redwood Research",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 27,
+   "days_open": 28,
    "skills": [],
    "words": 443
   },
@@ -5691,7 +5687,7 @@
    "org": "Redwood Research",
    "group": "Research and evaluations",
    "category": "Research",
-   "days_open": 61,
+   "days_open": 62,
    "skills": [],
    "words": 354
   },
@@ -5711,7 +5707,7 @@
    "org": "Redwood Research",
    "group": "Research and evaluations",
    "category": "Operations",
-   "days_open": 30,
+   "days_open": 31,
    "skills": [
     "Building processes and systems",
     "Finance and budgeting",
@@ -5735,7 +5731,7 @@
    "org": "UK AI Security Institute",
    "group": "Government",
    "category": "General application",
-   "days_open": 60,
+   "days_open": 61,
    "skills": [],
    "words": 1294
   },
@@ -5751,7 +5747,7 @@
    "org": "UK AI Security Institute",
    "group": "Government",
    "category": "General application",
-   "days_open": 68,
+   "days_open": 69,
    "skills": [],
    "words": 1132
   },
@@ -5767,7 +5763,7 @@
    "org": "UK AI Security Institute",
    "group": "Government",
    "category": "General application",
-   "days_open": 9,
+   "days_open": 10,
    "skills": [],
    "words": 1516
   },
@@ -5783,7 +5779,7 @@
    "org": "UK AI Security Institute",
    "group": "Government",
    "category": "General application",
-   "days_open": 9,
+   "days_open": 10,
    "skills": [],
    "words": 1928
   },
@@ -5799,7 +5795,7 @@
    "org": "UK AI Security Institute",
    "group": "Government",
    "category": "General application",
-   "days_open": 155,
+   "days_open": 156,
    "skills": [],
    "words": 1667
   },
@@ -5815,7 +5811,7 @@
    "org": "UK AI Security Institute",
    "group": "Government",
    "category": "General application",
-   "days_open": 129,
+   "days_open": 130,
    "skills": [],
    "words": 1372
   },
@@ -5831,7 +5827,7 @@
    "org": "UK AI Security Institute",
    "group": "Government",
    "category": "Research",
-   "days_open": 17,
+   "days_open": 18,
    "skills": [],
    "words": 2378
   },
@@ -5847,7 +5843,7 @@
    "org": "UK AI Security Institute",
    "group": "Government",
    "category": "Research",
-   "days_open": 31,
+   "days_open": 32,
    "skills": [],
    "words": 1847
   },
@@ -5863,7 +5859,7 @@
    "org": "UK AI Security Institute",
    "group": "Government",
    "category": "Engineering",
-   "days_open": 18,
+   "days_open": 19,
    "skills": [],
    "words": 1916
   },
@@ -5879,7 +5875,7 @@
    "org": "UK AI Security Institute",
    "group": "Government",
    "category": "Engineering",
-   "days_open": 3,
+   "days_open": 5,
    "skills": [],
    "words": 2393
   }
